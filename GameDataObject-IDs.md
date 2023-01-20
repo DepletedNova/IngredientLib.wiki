@@ -1,68 +1,86 @@
 A full list of IDs for every GameDataObject that is added via IngredientLib. The integer IDs should not be pasted into a mod but rather the string should be used to reference the IDs utilizing the [References](https://github.com/DepletedNova/IngredientLib/blob/master/References.cs) class.
 ***
 ## Providers
-* "Vinegar": `-1364500983`
-* "Chocolate": `-1641853284`
-* "Butter": `1668680768`
-* "Milk": `-182839971`
-* "Banana": `-1330174463`
-* "Peppers": `146329084`
-* "Lemon": `1969556125`
-* "Lime": `-1028296404`
-* "Oats": `2094446100`
-* "Pork": `-97167681`
-* "Chicken": `1525634059`
-* "Drumstick": `-230962390`
-* "Honey": `-2139088047`
-* "Whipping Cream": `-735449279`
-* "Ice": `1135673769`
+ * "vinegar": `-1046495756`
+ * "whipping cream": `-701535888`
+ * "chocolate": `-355122703`
+ * "butter": `-969079585`
+ * "milk": `-1503731703`
+ * "banana": `1302689447`
+ * "peppers": `1514549058`
+ * "lemon": `27370425`
+ * "lime": `1574932385`
+ * "oats": `-524808666`
+ * "pork": `470330617`
+ * "chicken": `-1752535887`
+ * "drumstick": `-1827043503`
+ * "honey": `-668569569`
+ * "box pasta": `588107150`
+ * "macaroni": `284116789`
+ * "ice": `-1428419343`
+ * "cinnamon": `-969156111`
+ * "syrup": `-826577517`
+ * "garlic": `-141081986`
 ***
 ## Ingredients
-* "Burned Porkchop": `-1666116968`
-* "Vinegar": `2060900032`
-* "Chocolate": `-1765387269`
-* "Chopped Chocolate": `-1354541474`
-* "Chocolate Shavings": `-998492948`
-* "Chocolate Sauce": `-1562636798`
-* "Ganache": `469143321`
-* "Butter": `154863149`
-* "Milk": `-1639512204`
-* "Chopped Banana": `-1305330591`
-* "Peeled Banana": `805033538`
-* "Banana": `1109387987`
-* "Chopped Peppers": `-1680366296`
-* "Peppers": `-761358087`
-* "Lemon": `-1536459651`
-* "Chopped Lemon": `-1989273785`
-* "Lemon Juice": `-679879107`
-* "Lime": `-1225823422`
-* "Chopped Lime": `-721894373`
-* "Lime Juice": `596588091`
-* "Oats": `878084900`
-* "Pork": `-1059651045`
-* "Porkchop": `1754393176`
-* "Chopped Pork": `2118523732`
-* "Bacon": `-2094235032`
-* "Shredded Chicken": `-2044293731`
-* "Cooked Chicken": `-915031589`
-* "Chicken": `510972621`
-* "Drumstick": `-1737864771`
-* "Cooked Drumstick": `-2033247054`
-* "Boneless Drumstick": `1902986926`
-* "Cooked Boneless Drumstick": `-1494639120`
-* "Drumstick Bone": `2104715991`
-* "Honey": `1135326563`
-* "Whipping Cream": `789244452`
-* "Unmixed Egg Dough": `480368010`
-* "Egg Dough": `-32573824`
-* "Caramel": `1541869211`
-* "Batter": `-271304848`
-* "Ice": `-34700965`
+ * "vinegar": `-1750310566`
+ * "whipping cream": `2108150450`
+ * "chocolate": `-1112250920`
+ * "chopped chocolate": `-1617676563`
+ * "chocolate shavings": `-1011709350`
+ * "chocolate sauce": `1745455256`
+ * "ganache": `469143321`
+ * "butter": `-93259867`
+ * "milk": `1619577431`
+ * "banana": `-217834704`
+ * "peeled banana": `-1690141235`
+ * "chopped banana": `1552627322`
+ * "peppers": `-1132835813`
+ * "chopped peppers": `-660464950`
+ * "lemon": `-495815657`
+ * "chopped lemon": `309278320`
+ * "lemon juice": `-286762439`
+ * "lime": `-1654785726`
+ * "chopped lime": `740053525`
+ * "lime juice": `590333054`
+ * "oats": `-333050704`
+ * "pork": `-1229908942`
+ * "porkchop": `88558632`
+ * "chopped pork": `1631155385`
+ * "bacon": `-1218569834`
+ * "burned porkchop": `571669855`
+ * "chicken": `1433569331`
+ * "shredded chicken": `192504156`
+ * "cooked chicken": `-2105733391`
+ * "drumstick": `-1866706849`
+ * "cooked drumstick": `2105980770`
+ * "boneless drumstick": `-1790742695`
+ * "cooked boneless drumstick": `1219467922`
+ * "drumstick bone": `-1725005192`
+ * "honey": `-646489689`
+ * "unmixed egg dough": `480368010`
+ * "egg dough": `-124353763`
+ * "egg dough pasta": `-968841181`
+ * "box pasta": `-993849099`
+ * "potted pasta": `1936739208`
+ * "cooked potted pasta": `-918156212`
+ * "macaroni": `-1359545598`
+ * "potted macaroni": `-921369031`
+ * "cooked potted macaroni": `877819303`
+ * "caramel": `232399956`
+ * "batter": `-271304848`
+ * "ice": `319025424`
+ * "cinnamon": `-799032050`
+ * "syrup": `1194786037`
+ * "garlic": `313376695`
+ * "peeled garlic": `573483885`
+ * "minced garlic": `1889520427`
 ***
 ## Split Ingredients
-* "Vinegar": `1709456108`
-* "Butter": `657097405`
-* "Milk": `1315189495`
-* "Banana Peel": `947858996`
-* "Honey": `779873085`
-* "Whipping Cream": `-287302179`
+ * "vinegar": `287955522`
+ * "whipping cream": `1534772205`
+ * "butter": `940592188`
+ * "milk": `-78083794`
+ * "banana peel": `1384368366`
+ * "honey": `1127340688`
+ * "syrup": `539434699`
