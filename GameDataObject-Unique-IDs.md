@@ -22,10 +22,14 @@ The mod name will fall under `ingredientlib` and then the unique names will be l
  * "cinnamon source": `-969156111`
  * "syrup source": `-826577517`
  * "garlic source": `-141081986`
+ * "jalapeños source": `-1529453031`
+ * "blueberries source": `52317992`
+ * "tortillas source": `-1618819249`
 ***
 ## Ingredients
  * "vinegar": `2060900032`
  * "whipping cream": `789244452`
+ * "whipped cream": `2053463330`
  * "chocolate": `-1765387269`
  * "chopped chocolate": `-1354541474`
  * "chocolate shavings": `-998492948`
@@ -76,6 +80,13 @@ The mod name will fall under `ingredientlib` and then the unique names will be l
  * "garlic": `-311100842`
  * "peeled garlic": `-1508849688`
  * "minced garlic": `788221055`
+ * "jalapeños": `-1099354627`
+ * "chopped jalapeños": `336629838`
+ * "blueberries": `-1572166029`
+ * "tortilla": `-710088085`
+ * "toasted tortilla": `301365618`
+ * "unfried tortilla chips": `-1343758322`
+ * "tortilla chips": `-1381554379`
 ***
 ## Split Ingredients
  * "vinegar ingredient": `287955522`
