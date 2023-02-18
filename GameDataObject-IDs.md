@@ -21,60 +21,71 @@ A full list of IDs for every GameDataObject that is added via IngredientLib. The
  * "cinnamon": `-969156111`
  * "syrup": `-826577517`
  * "garlic": `-141081986`
+ * "jalapeños": `-1529453031`
+ * "blueberries": `52317992`
+ * "tortillas": `-1618819249`
 ***
 ## Ingredients
- * "vinegar": `-1750310566`
- * "whipping cream": `2108150450`
- * "chocolate": `-1112250920`
- * "chopped chocolate": `-1617676563`
- * "chocolate shavings": `-1011709350`
- * "chocolate sauce": `1745455256`
+ * "vinegar": `2060900032`
+ * "whipping cream": `789244452`
+ * "whipped cream": `2053463330`
+ * "chocolate": `-1765387269`
+ * "chopped chocolate": `-1354541474`
+ * "chocolate shavings": `-998492948`
+ * "chocolate sauce": `-1562636798`
  * "ganache": `469143321`
- * "butter": `-93259867`
- * "milk": `1619577431`
- * "banana": `-217834704`
- * "peeled banana": `-1690141235`
- * "chopped banana": `1552627322`
- * "peppers": `-1132835813`
- * "chopped peppers": `-660464950`
- * "lemon": `-495815657`
- * "chopped lemon": `309278320`
- * "lemon juice": `-286762439`
- * "lime": `-1654785726`
- * "chopped lime": `740053525`
- * "lime juice": `590333054`
- * "oats": `-333050704`
- * "pork": `-1229908942`
- * "porkchop": `88558632`
- * "chopped pork": `1631155385`
- * "bacon": `-1218569834`
- * "burned porkchop": `571669855`
- * "chicken": `1433569331`
- * "shredded chicken": `192504156`
- * "cooked chicken": `-2105733391`
- * "drumstick": `-1866706849`
- * "cooked drumstick": `2105980770`
- * "boneless drumstick": `-1790742695`
- * "cooked boneless drumstick": `1219467922`
- * "drumstick bone": `-1725005192`
- * "honey": `-646489689`
+ * "butter": `154863149`
+ * "milk": `-1639512204`
+ * "banana": `1109387987`
+ * "peeled banana": `805033538`
+ * "chopped banana": `-1305330591`
+ * "peppers": `-761358087`
+ * "chopped peppers": `-1680366296`
+ * "lemon": `-1536459651`
+ * "chopped lemon": `-1989273785`
+ * "lemon juice": `-679879107`
+ * "lime": `-1225823422`
+ * "chopped lime": `-721894373`
+ * "lime juice": `596588091`
+ * "oats": `878084900`
+ * "pork": `-1059651045`
+ * "porkchop": `1754393176`
+ * "chopped pork": `2118523732`
+ * "bacon": `-2094235032`
+ * "burned porkchop": `-1666116968`
+ * "chicken": `510972621`
+ * "shredded chicken": `-2044293731`
+ * "cooked chicken": `-915031589`
+ * "drumstick": `-1737864771`
+ * "cooked drumstick": `-2033247054`
+ * "boneless drumstick": `1902986926`
+ * "cooked boneless drumstick": `-1494639120`
+ * "drumstick bone": `2104715991`
+ * "honey": `1135326563`
  * "unmixed egg dough": `480368010`
- * "egg dough": `-124353763`
- * "egg dough pasta": `-968841181`
- * "box pasta": `-993849099`
+ * "egg dough": `-32573824`
+ * "egg dough pasta": `804083836`
+ * "box pasta": `1564524923`
  * "potted pasta": `1936739208`
- * "cooked potted pasta": `-918156212`
- * "macaroni": `-1359545598`
+ * "cooked potted pasta": `-1900242704`
+ * "macaroni": `1434753547`
  * "potted macaroni": `-921369031`
- * "cooked potted macaroni": `877819303`
- * "caramel": `232399956`
+ * "cooked potted macaroni": `-519819761`
+ * "caramel": `1541869211`
  * "batter": `-271304848`
- * "ice": `319025424`
- * "cinnamon": `-799032050`
- * "syrup": `1194786037`
- * "garlic": `313376695`
- * "peeled garlic": `573483885`
- * "minced garlic": `1889520427`
+ * "ice": `-34700965`
+ * "cinnamon": `423181131`
+ * "syrup": `1962060938`
+ * "garlic": `-311100842`
+ * "peeled garlic": `-1508849688`
+ * "minced garlic": `788221055`
+ * "jalapeños": `-1099354627`
+ * "chopped jalapeños": `336629838`
+ * "blueberries": `-1572166029`
+ * "tortilla": `-710088085`
+ * "toasted tortilla": `301365618`
+ * "unfried tortilla chips": `-1343758322`
+ * "tortilla chips": `-1381554379`
 ***
 ## Split Ingredients
  * "vinegar": `287955522`
