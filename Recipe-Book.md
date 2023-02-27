@@ -119,6 +119,7 @@ Non-IngredientLib items will be highlighted and ingredients with specific proper
   - `1.3s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/chop.png"/> Chopped Pepper
 
 ### Pork
+**Model credits to: QuackAndCheese**
 > Requires a provider
 - Pork
   - `6.5s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/cook.png"/> Porkchop
