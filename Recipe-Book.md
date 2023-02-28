@@ -89,13 +89,13 @@ Non-IngredientLib items will be highlighted and ingredients with specific proper
 
 ### Noodles
 **Model credits to: QuackAndCheese**
-> Noodles <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/star.png"/> has two variants which are both interchangeable. Egg Noodles which is made manually and Box Noodles which is obtained via provider
+> <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/star.png"/> Noodles has two variants which are both interchangeable. Egg Noodles which is made manually and Box Noodles which is obtained via provider
 - `Flour` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/add.png"/> Cracked Egg
   - <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/equals.png"/> Unmixed Egg Dough
     - `1.6s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/knead.png"/> Egg Dough
-      - `1.3s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/knead.png"/> Noodles <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/star.png"/>
-- Noodles <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/star.png"/>
-  - <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/add.png"/> `Pot` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/add.png"/> `Water` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/equals.png"/> Uncooked Pot of Noodles
+      - `1.3s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/knead.png"/> <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/star.png"/> Noodles
+- <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/star.png"/> Noodles <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/add.png"/> `Pot` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/add.png"/> `Water`
+  - <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/equals.png"/> Uncooked Pot of Noodles
     - `4.5s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/cook.png"/> Cooked Pot of Noodles
 
 ### Macaroni
