@@ -24,6 +24,8 @@ A full list of IDs for every GameDataObject that is added via IngredientLib. The
  * "jalapeños": `-1529453031`
  * "blueberries": `52317992`
  * "tortillas": `-1618819249`
+ * "spinach": `207696279`
+ * "flour tortillas": `380533329`
 ***
 ## Ingredients
  * "vinegar": `2060900032`
@@ -86,6 +88,9 @@ A full list of IDs for every GameDataObject that is added via IngredientLib. The
  * "toasted tortilla": `301365618`
  * "unfried tortilla chips": `-1343758322`
  * "tortilla chips": `-1381554379`
+ * "spinach": `-816718493`
+ * "chopped spinach": `-1443366157`
+ * "flour tortillas": `-26755522`
 ***
 ## Split Ingredients
  * "vinegar": `287955522`
