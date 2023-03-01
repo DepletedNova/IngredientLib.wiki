@@ -25,6 +25,8 @@ The mod name will fall under `ingredientlib` and then the unique names will be l
  * "jalapeños source": `-1529453031`
  * "blueberries source": `52317992`
  * "tortillas source": `-1618819249`
+ * "spinach source": `207696279`
+ * "flour tortillas source": `380533329`
 ***
 ## Ingredients
  * "vinegar": `2060900032`
@@ -87,6 +89,9 @@ The mod name will fall under `ingredientlib` and then the unique names will be l
  * "toasted tortilla": `301365618`
  * "unfried tortilla chips": `-1343758322`
  * "tortilla chips": `-1381554379`
+ * "spinach": `-816718493`
+ * "chopped spinach": `-1443366157`
+ * "flour tortillas": `-26755522`
 ***
 ## Split Ingredients
  * "vinegar ingredient": `287955522`
