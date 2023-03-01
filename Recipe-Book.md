@@ -43,6 +43,13 @@ Non-IngredientLib items will be highlighted and ingredients with specific proper
     - `0.5s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/chop.png"/> Chocolate Shavings
       - `0.4s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/cook.png"/> Melted Chocolate
 
+### Corn Tortillas
+> Requires a provider
+- Corn Tortilla
+  - `1.3s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/cook.png"/> Toasted Corn Tortilla
+  - `1.3s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/chop.png"/> Sliced Corn Tortilla
+    - `3.2s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/cook.png"/> Tortilla Chips
+
 ### Cinnamon
 > Requires a provider
 - Cinnamon
@@ -54,6 +61,10 @@ Non-IngredientLib items will be highlighted and ingredients with specific proper
     - `6s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/cook.png"/> Cooked Boneless Drumstick
   - <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/split.png"/> Chicken Bone
   - `6s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/cook.png"/> Cooked Drumstick
+
+### Flour Tortillas
+> Requires a provider
+- Flour Tortilla
 
 ### Garlic
 > Requires a provider
@@ -126,18 +137,17 @@ Non-IngredientLib items will be highlighted and ingredients with specific proper
   - `2.4s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/chop.png"/> Chopped Pork
     - `4s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/cook.png"/> Bacon
 
+### Spinach
+**Model credits to: QuackAndCheese**
+> Requires a provider
+- Spinach
+  - `1.3s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/chop.png"/> Chopped Spinach
+
 ### Syrup
 **Model credits to: QuackAndCheese**
 > Requires a provider\
 > Combines with other items to continue a recipe
 - Syrup Bottle
-
-### Tortillas
-> Requires a provider
-- Tortilla
-  - `1.3s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/cook.png"/> Toasted Tortilla
-  - `1.3s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/chop.png"/> Sliced Tortilla
-    - `3.2s` <img width=24 align="center" src="https://github.com/DepletedNova/IngredientLib/blob/master/Icons/cook.png"/> Tortilla Chips
 
 ### Vinegar
 > Requires a provider\
