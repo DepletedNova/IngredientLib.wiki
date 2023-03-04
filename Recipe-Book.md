@@ -63,6 +63,7 @@ Non-IngredientLib items will be highlighted and ingredients with specific proper
   - `6s` <img width=24 align="center" src="https://wiki.plateupgame.com/icons/cook.png"/> Cooked Drumstick
 
 ### Flour Tortillas
+**Model credits to: Aduu**
 > Requires a provider
 - Flour Tortilla
 
